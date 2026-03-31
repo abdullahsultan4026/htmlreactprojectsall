@@ -1,0 +1,37 @@
+export default function Html2() {
+  return (
+    <>
+      <strong>
+        <ul>
+          <li>A</li>
+          <li>B</li>
+          <ol>
+            <li>B1</li>
+            <li>B2</li>
+            <ul>
+              <li>B2a</li>
+              <ul>
+                <li>B2aa</li>
+                <li>B2ab</li>
+              </ul>
+              <li>B2b</li>
+              <li>b2c</li>
+            </ul>
+          </ol>
+          <ol>
+            <li>
+              B3
+              <ol>
+                <li>B31</li>
+                <li>b32</li>
+              </ol>
+            </li>
+          </ol>
+        </ul>
+        <ul>
+          <li>C</li>
+        </ul>
+      </strong>
+    </>
+  );
+}
